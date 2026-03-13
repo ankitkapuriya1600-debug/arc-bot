@@ -1,0 +1,14 @@
+{
+  "name": "arc-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for ARC Reporting App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase": "^10.8.0",
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
